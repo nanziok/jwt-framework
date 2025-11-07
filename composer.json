@@ -97,7 +97,7 @@
         "symfony/serializer": "^5.4|^6.0|^7.0",
         "symfony/var-dumper": "^5.4|^6.0|^7.0",
         "symfony/yaml": "^5.4|^6.0|^7.0",
-        "symplify/easy-coding-standard": "^12.0"
+        "symplify/easy-coding-standard": "^12.0 || ^13.0"
     },
     "replace": {
         "web-token/encryption-pack": "self.version",
